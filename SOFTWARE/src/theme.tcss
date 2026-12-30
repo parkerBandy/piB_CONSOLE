@@ -1,0 +1,24 @@
+$bg: #0f111a;
+$accent: #ffffff;
+$text: #e0e6f0;
+
+Screen {
+    align: center top;
+    background: $bg;
+    color: $text;
+    border: heavy $accent;
+}
+
+Footer {
+    align: center middle;
+}
+
+#MENUTITLE {
+    width: auto;
+    text-align: center;
+    content-align: center middle; 
+    text-style: bold;
+    color: $accent;
+    background: $surface;
+    padding: 1 2;
+}
